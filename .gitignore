@@ -1,0 +1,27 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Hugging Face local cache
+.cache/
+huggingface_cache/
+
+# Logs and temporary files
+*.log
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
